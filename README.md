@@ -6,10 +6,13 @@ customer transactions backed by Azure SQL Database and Azure Blob Storage.
 ## Prerequisites
 
 - Python 3.10+
-- Azure CLI
+- Azure CLI (`az login`)
 - [ODBC Driver 18 for SQL Server](https://aka.ms/downloadodbc)
 - `jq`
-- Git Bash or WSL (Windows only)
+
+**macOS:** `brew install microsoft/mssql-release/msodbcsql18 jq`
+**Linux:** Follow the [ODBC docs](https://aka.ms/downloadodbc) for your distro, install `jq` via your package manager.
+**Windows:** Download the ODBC driver MSI; use Git Bash or WSL to run the deploy script.
 
 ## Deploy
 
